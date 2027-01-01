@@ -16,7 +16,7 @@ Ich baue ein praxisorientiertes Portfolio im Bereich Business und Data Analytics
 |---|---|
 | **Pflegeheim-Datenanalyse** | Belegung, Personalausfälle und Unterbesetzung analysieren; KPI-Reporting mit Python, SQL und Excel sowie Simulation und Dienstplanoptimierung. |
 | **[Vertriebsanalyse & Controlling](https://github.com/Banamert/Vertriebsanalyse)** ([Web-Dashboard](https://banamert.github.io/Vertriebsanalyse/)) | Umsatz, Marge, Rabatte und Plan-Ist-Abweichungen bewerten; Sternschema, SQL-Analysen, Excel-Dashboard und interaktives Web-Dashboard. Power-BI-Bericht im Aufbau. |
-| **[Business-Analytics-Fallstudien](https://github.com/Banamert/business-analytics-projekte)** | Personalfluktuation, Marketingeffizienz, Kundenbindung, A/B-Tests, Kündigungsprognose und Preisoptimierung mit statistischen und datenbasierten Methoden untersuchen. |
+| **[Business-Analytics-Fallstudien](https://github.com/Banamert/business-analytics-projekte)** | Personalfluktuation, Marketingeffizienz, Kundenbindung, A/B-Tests, Kündigungsprognose, Preisoptimierung und Lieferperformance mit statistischen und datenbasierten Methoden untersuchen. |
 
 ### Methoden & Werkzeuge
 
@@ -47,7 +47,7 @@ I am building a practical portfolio in business and data analytics. My focus is 
 |---|---|
 | **Healthcare Operations Analytics** | Analyse care-home occupancy, staff absences and understaffing using Python, SQL and Excel; explore simulation and roster optimisation. |
 | **[Sales Analytics & Controlling](https://github.com/Banamert/Vertriebsanalyse)** ([web dashboard](https://banamert.github.io/Vertriebsanalyse/)) | Evaluate revenue, margin, discounts and budget variance using a star schema, SQL analysis, Excel dashboards and an interactive web dashboard. Power BI report in progress. |
-| **[Business Analytics Case Studies](https://github.com/Banamert/business-analytics-projekte)** | Investigate employee turnover, marketing efficiency, customer retention, A/B testing, churn prediction and pricing optimisation using statistical and data-driven methods. |
+| **[Business Analytics Case Studies](https://github.com/Banamert/business-analytics-projekte)** | Investigate employee turnover, marketing efficiency, customer retention, A/B testing, churn prediction, pricing optimisation and delivery performance using statistical and data-driven methods. |
 
 ### Methods & tools
 
