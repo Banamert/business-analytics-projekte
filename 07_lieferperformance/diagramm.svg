@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300">
+<rect width="720" height="300" fill="#ffffff"/>
+<g font-family="Arial,sans-serif" fill="#1e293b">
+<text x="32" y="36" font-size="21" font-weight="bold">OTIF nach Dienstleister</text>
+<text x="32" y="60" font-size="13">Anteil vollständig und pünktlich gelieferter Aufträge (fiktiv, 2026)</text>
+<text x="32" y="114" font-size="15">A</text>
+<rect x="76" y="90" width="500" height="28" rx="4" fill="#e2e8f0"/>
+<rect x="76" y="90" width="413.1" height="28" rx="4" fill="#2563eb"/>
+<text x="592" y="111" font-size="15">82.6 %</text>
+<text x="32" y="172" font-size="15">B</text>
+<rect x="76" y="148" width="500" height="28" rx="4" fill="#e2e8f0"/>
+<rect x="76" y="148" width="387.0" height="28" rx="4" fill="#2563eb"/>
+<text x="592" y="169" font-size="15">77.4 %</text>
+<text x="32" y="230" font-size="15">C</text>
+<rect x="76" y="206" width="500" height="28" rx="4" fill="#e2e8f0"/>
+<rect x="76" y="206" width="410.3" height="28" rx="4" fill="#2563eb"/>
+<text x="592" y="227" font-size="15">82.1 %</text>
+<text x="32" y="284" font-size="12">0–100 % · gewichtet nach Lieferanzahl</text></g></svg>
